@@ -1,0 +1,32 @@
+*{                                  /* SELETOR UNIVERSAL */              
+    background-color:bisque;
+}
+
+p{                                  /*SELETOR DE TAG NORMAL */
+    text-align: center;
+    color: red;
+}
+
+#para1{                             /*SELETOR COM ID (identificador) */
+    text-align: center;
+    color: red;    
+}
+
+.center{                            /*SELETOR COM CLASS (classe agrupada)*/
+    text-align: center;     
+    color: red;
+}
+
+p.center2{                        /*SELETOR COM CLASS de uma TAG ESPECIFICA*/
+    text-align: center;
+    color: blue;
+}
+p.large{                    /*SELETOR COM CLASS de uma TAG ESPECIFICA*/
+    font-size: 300%;
+}
+
+h3,h4,h5{                   /*SELETOR COM MULTIPLAS CLASSES EM UMA LINHA*/
+    text-align: left;
+    color: purple;
+}
+
